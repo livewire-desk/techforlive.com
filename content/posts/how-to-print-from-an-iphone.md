@@ -3,7 +3,7 @@ title: How to Print From an iPhone Without Installing Anything
 seo_title: How to print from an iPhone: AirPrint steps that work
 description: Print from an iPhone with AirPrint: the exact steps, where Print hides in each app, maker apps for older printers, and fixes when the printer stays hidden.
 date: 2026-11-28T13:58:00
-updated: 2026-11-29T11:02:00
+updated: 2026-11-29T11:03:00
 category: internet-apps
 desk: apps
 image: https://tse4.mm.bing.net/th?q=how+to+print+from+an+iphone&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -34,6 +34,7 @@ cf_id: 17609
 <p>Messages has no Print option for a conversation. Save a photo from the chat first, then print it from Photos. A long text thread prints best after you copy it into Notes. Screenshots print from Photos like any other picture.</p>
 [[amazon:AirPrint wireless printer|AirPrint wireless printer|Suits a home with no computer nearby, since the iPhone prints straight to it over Wi-Fi.]]
 <h2>No AirPrint printer? Use the maker app instead</h2>
+<figure class="fig"><img src="https://tse4.mm.bing.net/th?q=printer+maker+app+open+on+an+iPhone+beside+a+printer&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="printer maker app open on an iPhone beside a printer" loading="lazy" decoding="async"></figure>
 <p>Older printers often lack AirPrint. The maker usually ships a free iPhone app that fills the gap. HP calls its app HP Smart. Epson calls its app Epson iPrint. Canon calls its app Canon PRINT Inkjet/SELPHY. Brother calls its app Brother iPrint&amp;Scan. Each one talks to its own brand over Wi-Fi.</p>
 <p>Install the app for your brand from the App Store, then open it and let it search for printers on your Wi-Fi network. Tap Add Printer if nothing appears on its own. The app guides you through the rest. Allow Local Network when iOS asks, or the app cannot see the printer.</p>
 <p>Pick Print Photos or Print Documents inside the app, then choose the file from your phone or a cloud drive. Set paper size, quality, and copies. Tap Print. That is the whole job. The app also shows ink levels and printer errors, which AirPrint never does. That extra detail helps when a job fails.</p>
