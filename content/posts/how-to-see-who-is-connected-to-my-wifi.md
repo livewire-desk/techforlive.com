@@ -3,7 +3,7 @@ title: How to See Who Is Connected to Your Wi-Fi Network
 seo_title: See who is on your Wi-Fi and remove strangers
 description: Check your router app or admin page to see every device on your Wi-Fi. Spot strangers, match names to gadgets, and lock your network down.
 date: 2026-11-28T15:18:00
-updated: 2026-11-28T15:18:00
+updated: 2026-11-29T11:03:00
 category: internet-apps
 desk: apps
 image: https://tse1.mm.bing.net/th?q=how+to+see+who+is+connected+to+my+wifi&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
