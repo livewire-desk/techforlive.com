@@ -1,0 +1,54 @@
+---
+title: How to Share Your Location With Family on iPhone
+seo_title: Share Your Location With Family on iPhone Easily
+description: Share your live location with family on iPhone through Family Sharing, Find My or Messages, and stop sharing any time. Plain steps, no extra app needed.
+date: 2026-11-30T14:25:00
+updated: 2026-11-30T14:25:00
+category: phones-batteries
+desk: phones
+image: https://tse3.mm.bing.net/th?q=how+to+share+your+location+with+family+on+iphone&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
+image_alt: iPhone showing the Find My app with family members listed on a map
+source: contentforge
+cf_id: 18252
+---
+<div class="key"><b>In short:</b> Open Settings, tap Family, then Location Sharing, and switch on sharing for each family member you choose. They will see where you are in the Find My app. You can also share for just an hour or a day from Messages, and stop any time.<ul><li>Turn on sharing in Settings &gt; Family &gt; Location Sharing, one tap per family member.</li><li>For a short trip, share from Messages instead, for one hour or until the end of the day.</li><li>Family sees your dot in Find My, not your messages, photos or browsing.</li><li>Stop sharing any time in Find My or Settings, with no message sent to anyone.</li></ul></div>
+<h2>How to share your location with family on iPhone</h2>
+<p>Family Sharing is the tidy way to share your location with family on iPhone. Once it is on, each person you pick can see where you are in the Find My app. You can see them too, if they share back. Nothing extra to install, and no third-party app gets your movements. Your location stays inside Apple&#x27;s own apps.</p>
+<p>The switch lives in Settings. Tap Family, then Location Sharing, and turn on sharing for each family member you want to include. If your phone is not the one sharing yet, tap Use This iPhone as My Location first. Each person you add gets a message saying you are sharing, and they can choose to share their location with you in return.</p>
+<p>There is one more switch worth turning on while you are there. It is called Automatically Share Location. With it on, you do not have to set sharing up again for each new member. Turn it off again if you would rather approve each new person by hand. That saves you repeating the setup each time a new phone joins the family.</p>
+<ol class="steps"><li>Open Settings and tap Family near the top of the screen.</li><li>Tap Location Sharing.</li><li>Turn on sharing for each family member you want to include.</li><li>If asked, tap Use This iPhone as My Location.</li><li>Turn on Automatically Share Location if new members should see you too.</li></ol>
+<table><thead><tr><th>At a glance</th><th>Answer</th></tr></thead><tbody><tr><td>Where to switch on</td><td>Settings &gt; Family &gt; Location Sharing</td></tr><tr><td>Short shares</td><td>One hour or until end of day</td></tr><tr><td>Ongoing shares</td><td>Until you turn them off</td></tr><tr><td>Family size</td><td>You plus up to five others</td></tr><tr><td>What family sees</td><td>Your dot in Find My</td></tr><tr><td>Needs</td><td>Location Services turned on</td></tr></tbody></table>
+<h2>Set up Family Sharing first if you have not already</h2>
+<figure class="fig"><img src="https://tse1.mm.bing.net/th?q=family+sitting+together+on+sofa+each+holding+an+iPhone&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="family sitting together on sofa each holding an iPhone" loading="lazy" decoding="async"></figure>
+<p>Location sharing only works inside a family group, so the first job is to set one up if you have not done so. One person becomes the organiser and sends the invitations. Everyone in the group needs their own Apple ID, which is the account they use for the App Store and iCloud. It costs nothing to set up.</p>
+<p>A family group holds you plus up to five other people, so six in total. The organiser invites each person from Settings, under Family, by tapping Add Member and choosing how to send the invitation. Invitations arrive as a message, and accepting takes one tap. The other person accepts it on their own iPhone, and then they are in.</p>
+<p>Family Sharing does more than location. The same group can share purchases, a photo album and a calendar, and parents can approve what children download. You do not have to use any of that to share a location, though. Each part of Family Sharing is switched on separately, so you can keep it to location only. That separation is handy, and it keeps the rest of your stuff private.</p>
+<h2>Share for an hour, a day, or for good in Messages</h2>
+<p>Not every share needs to last. If you are meeting family across town, or driving home late, a short share is the better tool. Open the conversation in Messages, tap the plus button, then tap Location, and pick how long it lasts. One hour covers a quick trip, and until the end of the day covers a longer one. It is the kind of share you set and forget for an afternoon.</p>
+<p>The same choices live in the Find My app. Open Find My, tap the People tab, then tap the plus button and Share My Location. Pick a person, then choose one hour, until the end of the day, or indefinitely. A custom length is offered on newer iPhones too, so you can match the share to a flight or a school run.</p>
+<p>Messages has one more trick for worried families. Check In needs iOS 17 or later. It tells a family member automatically when you arrive somewhere, or warns them if you do not arrive when expected. It shares your route and your battery level with that one person only, and only for that trip.</p>
+<ul><li>One hour: a school pickup, a short drive, meeting at a station.</li><li>Until the end of the day: a day trip, a long drive, a day out with the kids.</li><li>Indefinitely: family members you always want to be able to find you.</li><li>Check In: one trip only, with an automatic alert if you do not arrive.</li></ul>
+<h2>See where your family is, and get arrival alerts</h2>
+<figure class="fig"><img src="https://tse2.mm.bing.net/th?q=parent+checking+Find+My+app+showing+child+location+on+map&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="parent checking Find My app showing child location on map" loading="lazy" decoding="async"></figure>
+<p>Seeing your family is the other half of the deal. Open Find My and tap the People tab to see everyone who shares with you, each as a dot on the map. Tap a name to see their address, get directions, or play a sound on their phone if they have lost it somewhere nearby.</p>
+<p>Arrival alerts save you from checking the map every few minutes. In Find My, tap a family member, then tap Add under Notifications and choose Notify Me. You can ask to be told when they arrive somewhere, like home or school, or when they leave a place. The alert goes to you only, and the other person is told that you set it up. That beats texting &quot;are you there yet?&quot; every ten minutes.</p>
+<p>Lost devices are where family location sharing quietly earns its keep. When a family member shares their location, you can help find a missing phone or tablet of theirs. Do it from your own iPhone, or from iCloud.com in a browser. It is the same Find My list you already use for your own devices.</p>
+<h2>Stop sharing, and what your family can and cannot see</h2>
+<p>Sharing is easy to undo. In Find My, tap the People tab, tap the person, and tap Stop Sharing My Location. You can do the same in Settings, under Family and then Location Sharing, by tapping the member and choosing to stop. Do it for one person or for everyone, as you like. You stay in charge of who sees you, and for how long.</p>
+<p>What family members see is narrower than most people fear. They see a dot on a map, and roughly where that dot is. They cannot see your messages, your photos, your browsing, or what apps you open. Your location is the only thing being shared, and it stops the moment you switch it off. That limit is what makes sharing feel safe to try.</p>
+<p>Children are a special case. Their sharing settings are managed by a parent, so a child cannot always change them alone. That is by design, so a parent keeps control. An adult family member can always turn their own sharing off, and no permission is needed to do it.</p>
+<div class="note"><b>Tip:</b> Sharing from the wrong device? On the iPhone you want to share from, go to Settings, tap your name, then Find My, and tap Use This iPhone as My Location.</div>
+<h2>When location sharing does not work</h2>
+<p>The most common reason sharing fails is Location Services being off. Your iPhone cannot share a place it is not allowed to know. Check Settings, then Privacy and Security, then Location Services, and make sure it is on. Find My also needs to be on, under your name in Settings, with the same Apple ID signed in. It is the first thing to check when sharing stops working. Without it, your family sees an old dot, or none at all.</p>
+<p>A second trap is sharing from a device you left at home. If you own an iPhone and an iPad, your location comes from just one of them. Open Settings on the device you actually carry, tap your name, then Find My. Then tap Use This iPhone as My Location, so the dot follows the right gadget.</p>
+<p>Old software causes the quietest failures. Live location sharing needs recent software on both phones, and some choices, like Check In, need a newer version still. If an option you expect is missing, update the iPhone in Settings, under General and then Software Update, and try again.</p>
+<ul><li>Location Services off: nothing shares, and Find My shows an old or missing dot.</li><li>Wrong device: the dot sits at home while you are out, because the iPad is sharing.</li><li>Old iOS: newer sharing choices simply do not appear until you update.</li><li>No signal: a phone with no connection shows its last known place until it reconnects.</li></ul>
+<h2>Quick answers</h2>
+<h3>Can my family see my location without me knowing?</h3>
+<p>No. You choose who sees you, and the Find My app shows everyone you share with under the People tab. You can stop sharing with any of them at any time.</p>
+<h3>Does sharing my location drain my battery?</h3>
+<p>Sharing on its own is a small job for the phone. The bigger battery cost comes from leaving the Find My map open all day, so close the app when you are done looking.</p>
+<h3>Can I share my location with someone who is not in my family group?</h3>
+<p>Yes. In Find My, tap the People tab, tap the plus button, then Share My Location, and pick any contact. You can choose one hour, until the end of the day, or indefinitely, just as you would with a family member.</p>
+<h3>What happens to location sharing if I turn off my iPhone?</h3>
+<p>Your family sees your last known location until the phone comes back online. They cannot track a phone that is switched off, and the dot will not move until the phone is on again and has a connection.</p>
