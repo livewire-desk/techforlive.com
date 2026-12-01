@@ -3,7 +3,7 @@ title: How to Scan a Document With Your Phone in a Minute
 seo_title: Scan a Document With Your Phone: iPhone & Android
 description: Scan a document with your phone using the free scanner already built in: Notes on iPhone, Google Drive on Android. Sharp PDF in a minute, no app to buy.
 date: 2026-11-30T15:07:00
-updated: 2026-11-30T15:07:00
+updated: 2026-12-01T11:00:00
 category: internet-apps
 desk: apps
 image: https://tse1.mm.bing.net/th?q=how+to+scan+a+document+with+your+phone&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -31,6 +31,7 @@ cf_id: 18253
 <table><caption>Built-in phone scanners at a glance</caption><thead><tr><th>Scanner</th><th>Where it lives</th><th>Saves as</th><th>Best for</th></tr></thead><tbody><tr><td>iPhone Notes</td><td>Inside a note</td><td>PDF</td><td>A quick scan to send at once</td></tr><tr><td>iPhone Files</td><td>A folder you pick</td><td>PDF</td><td>Keeping receipts and forms</td></tr><tr><td>Google Drive</td><td>Your Drive cloud</td><td>PDF</td><td>Scans you need on a computer</td></tr><tr><td>Files by Google</td><td>On the phone</td><td>PDF</td><td>Scans you would rather not upload</td></tr></tbody></table>
 <div class="note"><b>Tip:</b> Menu labels and scanner availability vary with your iOS or Android version and app updates. If a button is missing, update the app and look again.</div>
 <h2>Six habits that make a scan sharp instead of blurry</h2>
+<figure class="fig"><img src="/media/person-holding-a-smartphone-over-a-paper-document--a6ce7c19bb-800.webp" alt="Person holding a smartphone over a paper document to scan it" loading="lazy" decoding="async"><figcaption>Photo: Yaroslav Shuraev, Pexels License</figcaption></figure>
 <p>Good light matters more than a good camera. Scan near a window in daylight, or under a bright lamp, and keep your own shadow off the page. A dark room forces the camera to work harder, and the text comes out soft. Lay the page flat on a plain surface, and smooth out any curls or folds first.</p>
 <p>Hold the phone still and straight above the page, not at an angle. Fill the frame with the paper, but leave a little margin around the edges so the scanner can find them. If your hands shake, rest your elbows on the table, or prop the phone on a stack of books and slide the paper underneath it. Take your time. A slow, steady scan beats a fast, blurry one.</p>
 <p>Check every page before you tap Done. Zoom in and read a line or two, and look at the corners, where text gets cut off most often. A scan that looks fine as a thumbnail can be unreadable when someone opens it full size. Retaking one page takes seconds. Sending a blurry scan and being asked to do it again takes far longer.</p>
