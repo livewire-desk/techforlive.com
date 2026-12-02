@@ -3,7 +3,7 @@ title: How to Use a USB Flash Drive With Your iPhone
 seo_title: Use a USB Flash Drive With an iPhone: Full Steps
 description: Plug a USB flash drive into your iPhone and open it in Files. Which adapter you need, which formats work, and how to move photos and files both ways.
 date: 2026-12-01T15:37:00
-updated: 2026-12-01T15:37:00
+updated: 2026-12-02T10:58:00
 category: pc-storage
 desk: pc
 image: /media/lightning-flash-drive-for-iphone-with-usb-and-ligh-a579012363-1200.webp
@@ -37,6 +37,7 @@ cf_id: 18746
 <p>Photos take a different path, and it keeps the original quality. Switch to the Photos app and pick the photos and videos you want. Use the share button, then tap Export Unmodified Original. Choose your drive under Locations, then tap Save. Exported photos arrive as the original files, not the edited versions. Edited photos export in their unedited form, so keep that in mind if you cropped or filtered them.</p>
 <p>Check the copy before you walk away. Open the file on the drive and make sure it opens cleanly. Photos should show their pictures, and documents should show their pages. If a file will not open, copy it again. That quick check saves a second trip later.</p>
 <h2>How to bring files from the drive onto your iPhone</h2>
+<figure class="fig"><img src="https://tse4.mm.bing.net/th?q=photos+importing+from+flash+drive+into+iPhone+Photos&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="photos importing from flash drive into iPhone Photos" loading="lazy" decoding="async"></figure>
 <p>That connection also works in reverse, and it is handy when someone hands you a drive full of photos. With the drive connected, open the Photos app. In Photos, tap Import, then pick the photos and videos you want. Import All takes everything, or you can tap the items you want, then Import, then Import Selected. They land in your photo library. After the import, the phone asks whether to keep or delete the copies on the drive.</p>
 <p>Documents and other files go through the Files app instead. Under Locations, open the drive and pick the files you want. With the three-dot menu, tap Select, choose the files, then tap Copy. Go to <strong>On My iPhone</strong> or iCloud Drive, touch and hold an empty spot, and tap Paste. They now live on the phone. Photos saved this way sit in Files, not in the Photos app. To put a photo in your library, open it in Files, tap the share button, and save it to Photos.</p>
 <p>Some files will not open on an iPhone, even when the copy works fine. Common formats like PDF, JPG, PNG, MP4, and MOV open without extra apps. Files in a rare format may need their own app, or a computer. Check the file type before you copy a whole folder. Carrying files your phone cannot open is just dead weight.</p>
