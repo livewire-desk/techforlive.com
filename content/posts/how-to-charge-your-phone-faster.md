@@ -3,7 +3,7 @@ title: How to Charge Your Phone Faster in Around 30 Minutes
 seo_title: Charge Your Phone Faster: The Right Charger and Cable
 description: Charge your phone faster with the right adapter, cable and settings: what fast charging means, which charger to use, and the settings that help.
 date: 2026-12-02T13:27:00
-updated: 2026-12-02T13:27:00
+updated: 2026-12-03T10:59:00
 category: phones-batteries
 desk: phones
 image: https://tse4.mm.bing.net/th?q=how+to+charge+your+phone+faster&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -32,6 +32,7 @@ cf_id: 19192
 [[amazon:20W USB-C power adapter USB PD|20W USB-C power adapter|The adapter that unlocks fast charging on an iPhone 8 or later: 20 watts or higher with USB Power Delivery.]]
 [[amazon:USB-C to USB-C charging cable|USB-C to USB-C charging cable|The right cable for iPhone 15 and later, so a fast adapter is not slowed down by the wrong cable.]]
 <h2>Wired or wireless: which one is faster?</h2>
+<figure class="fig"><img src="https://tse2.mm.bing.net/th?q=how+to+charge+your+phone+faster+Wired+wireless+one+faster%3F&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="how to charge your phone faster - Wired or wireless: which one is faster?" loading="lazy" decoding="async"></figure>
 <p>Side by side, a cable charges faster than a wireless pad. Power flows straight into the phone through a cable. Wireless charging sends power through the air between two coils, and some of that power is lost as heat. So the fastest times in this guide all use a cable and a wall adapter. Wireless charging is handy on a desk or a bedside table, where the phone can sit for hours. When you need power in a hurry, wireless is the wrong tool.</p>
 <p>MagSafe is Apple&#x27;s magnetic wireless charger, and it has its own wattage figures. On an iPhone 15 or earlier, MagSafe charges at up to 15 watts when it is paired with a 20-watt or higher adapter. Newer phones need a stronger adapter to reach their best wireless speed. For the iPhone 16, iPhone 17 and iPhone Air, you need a MagSafe Charger with a 30-watt or higher adapter. Each newer model asks for a stronger adapter, so check the wireless figure for your own phone before you buy a charger.</p>
 <p>Your socket matters too. Wall power beats a low-power USB port on a laptop, because the laptop port may offer only a trickle of power. If your only choice is a laptop, use a port marked for charging if your laptop has one, and keep the laptop plugged in. Even so, expect a slower charge than from the wall. For a quick top-up before you leave the house, the wall socket and a cable are always the fastest pair you already own.</p>
