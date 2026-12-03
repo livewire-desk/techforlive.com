@@ -3,7 +3,7 @@ title: How to Force Restart an iPhone: Steps for Every Model
 seo_title: How to Force Restart an iPhone: Steps for Any Model
 description: Force restart any iPhone with the right button presses for your model: iPhone 8 and later, iPhone 7, iPhone 6s and older. Clear steps, and no data lost.
 date: 2026-12-02T14:10:00
-updated: 2026-12-02T14:10:00
+updated: 2026-12-03T10:59:00
 category: phones-batteries
 desk: phones
 image: https://tse4.mm.bing.net/th?q=how+to+force+restart+an+iphone&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -36,6 +36,7 @@ cf_id: 19191
 <p>Never force restart during a software update. An update rewrites the phone&#x27;s system software, and interrupting it can cause problems. Wait for the update to finish, even if the progress bar seems stuck. If the phone has been updating for a very long time with no change, charge it and contact Apple Support instead.</p>
 <p>Even so, a force restart will not fix every problem. A battery that has run flat needs charging first. Damage to the screen may need a repair instead. What a restart clears is a frozen moment, not a fault in the hardware. If the same freeze keeps coming back, something deeper is wrong.</p>
 <h2>What to do if your iPhone still won&#x27;t respond</h2>
+<figure class="fig"><img src="https://tse1.mm.bing.net/th?q=how+to+force+restart+an+iphone+if+still+won%27t+respond&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="how to force restart an iphone - What to do if your iPhone still won&#x27;t respond" loading="lazy" decoding="async"></figure>
 <p>Sometimes the first force restart does nothing. Do not panic. Most often, the cause is a flat battery. Plug the phone into a charger you trust and leave it alone for a while. Give the phone time to take in some charge before you try again. With no charge, the phone cannot show the Apple logo, however long you hold the button.</p>
 <p>Check the cable and the charger while you wait. A loose cable or a broken charger will not fill the battery. Try a different cable if you have one. Try a different socket or a different charger. Make sure the cable sits firmly in the port, because a loose fit may not charge at all.</p>
 <p>If charging and a second force restart still do not work, contact Apple Support. Tell them what you have already tried. Say which buttons you pressed and what the screen showed. That saves time, because they will not ask you to repeat steps you have already done. They can also tell you whether the phone needs a repair.</p>

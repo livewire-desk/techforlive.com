@@ -3,7 +3,7 @@ title: How to Clear Cache on iPhone: Safari, Chrome and Apps
 seo_title: How to Clear Cache on iPhone in Safari and Chrome
 description: Clear the cache on your iPhone in Safari, Chrome and your apps: the exact menu paths, what stays safe, and the mistakes to avoid.
 date: 2026-12-02T15:37:00
-updated: 2026-12-02T15:37:00
+updated: 2026-12-03T10:59:00
 category: phones-batteries
 desk: phones
 image: https://tse2.mm.bing.net/th?q=how+to+clear+cache+on+iphone&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -29,6 +29,7 @@ cf_id: 19193
 <p>Chrome&#x27;s cache comes back quickly, because every page you open adds new files to it. That is normal. The cache exists to speed things up, so clearing it is a fix for a problem, not a daily chore. Think of it as a fix for a misbehaving page, and nothing more. If Chrome still feels slow after a clear, the cache was probably not the cause.</p>
 <ol class="steps"><li>Open Chrome and tap the three-dot menu.</li><li>Open History, then Delete Browsing Data.</li><li>Select Cached Images and Files, then confirm.</li></ol>
 <h2>Clear app cache without deleting the app</h2>
+<figure class="fig"><img src="https://tse4.mm.bing.net/th?q=how+to+clear+cache+on+iphone+app+without+deleting&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="how to clear cache on iphone - Clear app cache without deleting the app" loading="lazy" decoding="async"></figure>
 <p>Apps such as social media, shopping and video apps keep their own cache too. A video app saves thumbnails and clips so feeds load fast. A shopping app saves product pictures the same way. Over time those files can take up a noticeable amount of space. Some apps let you clear them from inside the app. Others give you no such button, and then you need a different route.</p>
 <p>Check the app&#x27;s own settings first. TikTok is a good example: go to Profile, then Settings and Privacy, then Free up space, then Clear cache. Many apps hide a similar option under settings, storage or data use. It is worth a quick look before you do anything drastic. Clearing an app&#x27;s cache this way leaves your account and settings alone.</p>
 <p>If the app has no such option, open Settings, then General, then iPhone Storage. Select the app, then tap Offload App or Delete App. Offload App is the gentler choice: the app goes, but its documents and data stay, so a reinstall picks up where you left off. Delete App is the full reset: the app and everything it stored locally go together. When you only want the space back, Offload is the one to pick.</p>
