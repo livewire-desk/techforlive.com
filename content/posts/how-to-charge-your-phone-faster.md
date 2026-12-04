@@ -3,7 +3,7 @@ title: How to Charge Your Phone Faster in Around 30 Minutes
 seo_title: Charge Your Phone Faster: The Right Charger and Cable
 description: Charge your phone faster with the right adapter, cable and settings: what fast charging means, which charger to use, and the settings that help.
 date: 2026-12-02T13:27:00
-updated: 2026-12-03T10:59:00
+updated: 2026-12-04T11:05:00
 category: phones-batteries
 desk: phones
 image: https://tse4.mm.bing.net/th?q=how+to+charge+your+phone+faster&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -21,6 +21,7 @@ cf_id: 19192
 <table><thead><tr><th>At a glance</th><th>Answer</th></tr></thead><tbody><tr><td>Fast charge</td><td>About 50% in around 30 minutes</td></tr><tr><td>Adapter</td><td>20 W or higher, USB-C PD</td></tr><tr><td>iPhone 17 Pro</td><td>50% in around 20 minutes, 40 W+</td></tr><tr><td>MagSafe</td><td>Up to 15 W on iPhone 15 and earlier</td></tr><tr><td>Past 80%</td><td>Charging slows to protect the battery</td></tr></tbody></table>
 [[tool:battery-life-calculator]]
 <h2>What fast charging means, in plain English</h2>
+<figure class="fig"><img src="/media/a-smartphone-connected-to-a-charger-on-a-wooden-ta-6baccc9126-800.webp" alt="A smartphone connected to a charger on a wooden table" loading="lazy" decoding="async"><figcaption>Photo: Beyzaa, Pexels License</figcaption></figure>
 <p>Fast charging is not a special mode you switch on. It is what happens when your charger can deliver more power than the small charger that came in the box years ago. Power is measured in watts, shortened to W. One watt is a volt multiplied by an amp, and a higher wattage means more energy reaches your phone each second. Your phone and the charger agree on a safe level first. No charger forces power into a phone that cannot take it.</p>
 <p>Apple&#x27;s own support page gives the numbers for iPhones. An iPhone 8 or later supports fast charging. You need a 20-watt or higher USB-C adapter that supports USB Power Delivery. That adapter takes the phone to about 50 percent battery in around 30 minutes. Newer models go faster with a bigger adapter. The iPhone 17, 17 Pro and 17 Pro Max reach about 50 percent in around 20 minutes with a 40-watt adapter or higher. The iPhone 17e and iPhone Air reach 50 percent in around 30 minutes with a 20-watt adapter or higher.</p>
 <p>Two things shape the number you actually see. First comes the adapter: a 5-watt adapter from an old phone box cannot fast-charge, however new the phone is. Next comes the cable: the wrong cable caps the speed before the charger can do its job. Battery level matters too. Near empty, a phone takes power quickly, and charging slows as the battery fills. So the fastest gains come in the first half of a charge, which is why the figures above are given as time to 50 percent.</p>
