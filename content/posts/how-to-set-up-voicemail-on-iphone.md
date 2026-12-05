@@ -1,0 +1,63 @@
+---
+title: How to Set Up Voicemail on iPhone in a Few Minutes
+seo_title: How to Set Up Voicemail on iPhone: Password and Greeting
+description: Set up voicemail on your iPhone in minutes: create a password, record a greeting, and fix setup problems when the Voicemail tab will not cooperate.
+date: 2026-12-05T15:14:00
+updated: 2026-12-05T15:14:00
+category: phones-batteries
+desk: phones
+image: https://tse1.mm.bing.net/th?q=how+to+set+up+voicemail+on+iphone&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
+image_alt: iPhone showing the Voicemail tab in the Phone app
+source: contentforge
+cf_id: 20109
+---
+<div class="key"><b>In short:</b> Open the Phone app, tap Voicemail, then tap Set Up Now. Create a voicemail password, then pick a greeting. Choose Default for the standard greeting or Custom to record your own. Tap Save and your voicemail is ready. The whole job takes a few minutes.<ul><li>Phone app, Voicemail, Set Up Now: password, greeting, Save.</li><li>Visual Voicemail needs carrier support; without it you call in.</li><li>Live Voicemail shows a live transcript as the caller speaks.</li><li>Forgot your password? Only your carrier can reset it.</li><li>Test your mailbox by calling your own number.</li></ul></div>
+<h2>How to set up voicemail on iPhone</h2>
+<p>Setting up voicemail takes a few minutes and one trip through the Phone app. The first time you tap Voicemail, your iPhone asks you to create a password and pick a greeting. That is the whole setup. Nothing else needs installing, and no app from the App Store is involved.</p>
+<p>Your voicemail password guards your messages. You need it when you check voicemail from another phone, and your carrier may ask for it when you change settings. Pick a code you will remember but a stranger could not guess. Write it down somewhere safe at home, because a forgotten password means a call to your carrier.</p>
+<p>The greeting is what callers hear when you miss their call. The Default greeting uses your phone number and a standard recording. A Custom greeting lets you say your name and ask callers to leave a number. Either choice works, and you can change it later in seconds.</p>
+<p>Once you tap Save, your mailbox is live. Call your own number from another phone and let it ring out. You should hear your greeting, then a beep. Leave a short test message and check that it appears in the Voicemail tab. That test takes a minute and proves the setup worked.</p>
+<ol class="steps"><li>Open the Phone app on your iPhone.</li><li>Tap Voicemail at the bottom of the screen.</li><li>Tap Set Up Now.</li><li>Create a voicemail password, then enter it again to confirm it.</li><li>Choose Default or Custom for your greeting.</li><li>If you choose Custom, tap Record, speak your greeting, then tap Stop.</li><li>Tap Play to hear it back, then tap Save.</li></ol>
+<table><thead><tr><th>At a glance</th><th>Answer</th></tr></thead><tbody><tr><td>Setup path</td><td>Phone app &gt; Voicemail &gt; Set Up Now</td></tr><tr><td>Password</td><td>Created at first setup</td></tr><tr><td>Greeting</td><td>Default or Custom</td></tr><tr><td>Live Voicemail</td><td>Settings &gt; Apps &gt; Phone</td></tr><tr><td>Change password</td><td>Settings &gt; Apps &gt; Phone</td></tr><tr><td>Needs</td><td>Carrier support</td></tr></tbody></table>
+<h2>Visual voicemail, carrier voicemail and Live Voicemail are three different things</h2>
+<figure class="fig"><img src="https://tse2.mm.bing.net/th?q=voicemail+messages+listed+on+iPhone+screen&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="voicemail messages listed on iPhone screen" loading="lazy" decoding="async"></figure>
+<p>Three features share the word voicemail, and mixing them up causes most confusion. Visual Voicemail shows your messages as a list in the Phone app. Carrier voicemail is the mailbox your phone company keeps on its network. Live Voicemail shows a live transcript while someone leaves a message.</p>
+<p>Visual Voicemail is the one most people want. You see each message with the caller&#x27;s name and length, and you tap one to play it. You can delete messages in any order instead of listening to them all. A badge on the Voicemail icon shows how many messages you have not heard yet.</p>
+<p>Carrier voicemail is the older system underneath. Your phone company stores the messages, and you reach them by calling a voicemail number and keying in a code. Visual Voicemail is simply a screen on top of that same mailbox. If your carrier does not support Visual Voicemail, the phone app falls back to calling in.</p>
+<p>Live Voicemail is an iPhone feature, not a carrier one. When it is on, your iPhone shows the caller&#x27;s words on screen as they speak. You can pick up mid-message or let it finish. Apple says it works in English in the United States and Canada. Turn it on in Settings, then Apps, then Phone, then Live Voicemail.</p>
+<table><caption>The three kinds of iPhone voicemail</caption><thead><tr><th>Feature</th><th>What it does</th><th>Where you set it up</th><th>What it needs</th></tr></thead><tbody><tr><td>Visual Voicemail</td><td>Messages as a list you tap to play</td><td>Phone app &gt; Voicemail</td><td>Carrier support</td></tr><tr><td>Carrier voicemail</td><td>Mailbox on your carrier&#x27;s network</td><td>Call your voicemail number</td><td>Any voice plan with voicemail</td></tr><tr><td>Live Voicemail</td><td>Live transcript while a caller speaks</td><td>Settings &gt; Apps &gt; Phone</td><td>iPhone with Live Voicemail</td></tr></tbody></table>
+<h2>Record a greeting callers will understand</h2>
+<p>Your greeting is the first thing a caller hears, so make it short and clear. Say your name, say you cannot take the call, and ask for a message. Keep it under twenty seconds. Long greetings make callers hang up before the beep.</p>
+<p>The Default greeting is fine for most people. It plays your phone number in a standard voice and asks the caller to leave a message. It costs no time and never sounds wrong. Pick it if you want the job done now and plan to record your own later.</p>
+<p>A Custom greeting sounds more personal and tells callers they reached the right person. Record it in a quiet room and hold the phone a normal distance from your mouth. Speak slowly and say your name clearly. Tap Play to hear it back, and record again if you stumble.</p>
+<p>A good greeting answers three questions: whose phone is this, what should I do, and will you call back. Try this pattern: your name, a short line that you cannot answer, then ask for a name, a number and a brief message. Skip jokes, background music and long apologies. Callers want to know they reached you.</p>
+<p>Change your greeting any time you like. In the Phone app, tap Voicemail, then Greeting, and pick Custom again. Record the new one and tap Save. The old greeting is replaced at once.</p>
+<h2>What to do when the Voicemail tab says Call Voicemail</h2>
+<p>Some iPhones show a Call Voicemail button instead of Set Up Now. That means your carrier runs voicemail its own way and your plan does not include Visual Voicemail. You still get voicemail, but you reach it by calling in rather than tapping a list.</p>
+<p>Tap Call Voicemail and your phone dials your carrier&#x27;s voicemail line. A recording walks you through the setup. It asks you to create a PIN, which is a short number code, and to record a greeting. Follow the prompts and write down the PIN when you set it.</p>
+<p>Check two things before you call anyone. Open Settings, then General, then About, and install a carrier settings update if your iPhone offers one. These updates refresh the settings your carrier sends your phone. Then restart the iPhone and open the Phone app again.</p>
+<p>Still nothing? Ring your own number from a different phone and wait for the call to go to voicemail. If you reach a voicemail greeting or a setup recording, your mailbox exists and the carrier can switch it on. If the call just rings and rings, your line may have no voicemail at all. Contact your carrier and ask them to add voicemail to your plan.</p>
+<div class="note warn"><b>Warning:</b> If the Voicemail tab only offers Call Voicemail, no setting on your phone will add Visual Voicemail. Your carrier has to add it to your plan.</div>
+<h2>Mistakes that stop voicemail working</h2>
+<figure class="fig"><img src="https://tse3.mm.bing.net/th?q=iPhone+Settings+Phone+call+forwarding+switch&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="iPhone Settings Phone call forwarding switch" loading="lazy" decoding="async"></figure>
+<p>Most voicemail failures come from a setting, not a broken phone. Start with call forwarding. If every call goes to another number, voicemail never gets a chance to answer. Open Settings, then Apps, then Phone, then Call Forwarding, and make sure the switch is off.</p>
+<p>Another common problem is forgetting the voicemail password. You can change it on the phone in Settings, then Apps, then Phone, then Change Voicemail Password. That only works if you know the current one. If you forgot it, your carrier has to reset it, and they will check your identity first.</p>
+<p>A SIM card swap can also cost you messages. Apple warns that swapping your SIM card can delete your voice messages, so save any message that matters before you change cards. Some carriers move the messages with the number, and some do not. Ask your carrier before you swap if the messages matter.</p>
+<p>Some plans simply leave Visual Voicemail out. Apple says voicemail and Visual Voicemail come from select carriers in select countries or regions. A cheap plan or a resold plan may not include it. Check what your plan includes before you spend an hour fighting the settings.</p>
+<div class="note warn"><b>Common mistake:</b> Turning on call forwarding sends every call elsewhere, so voicemail never rings. Check that switch before you blame the phone.</div>
+<h2>Keep voicemail working after setup</h2>
+<p>Setup is done, but a little upkeep keeps voicemail reliable. Once a month, dial your number from a second phone. Leave a quick message and make sure it shows up under Voicemail. A mailbox that silently stops working is worse than one that never worked, because callers assume you heard them.</p>
+<p>Update your greeting when your situation changes. A holiday greeting that says you are away stops working the day you return. Swap it whenever you like: open the Voicemail screen and tap Greeting to record a new one. The same screen lets you switch back to Default in one tap.</p>
+<p>You can also change the sound that announces a new message. Open Settings, then Sounds &amp; Haptics, then New Voicemail, and pick a tone you will notice. A quiet tone means missed messages. Pick one that cuts through a noisy room.</p>
+<p>If you use iCloud, your voicemails can follow you between devices. Open Settings, tap your name, then iCloud, then See All next to Saved to iCloud, and turn on Phone &amp; FaceTime. Your Live Voicemail and carrier voicemail messages then sync through iCloud. Delete a message on one device and it goes from the others too.</p>
+<h2>Quick answers</h2>
+<h3>Do I need a voicemail password?</h3>
+<p>Yes. Your iPhone asks you to create one the first time you tap Voicemail. You need it to hear messages from another phone, and your carrier may ask for it when you change settings. Pick a code you can remember and keep it written down somewhere safe at home.</p>
+<h3>Why does my iPhone say Call Voicemail instead of Set Up Now?</h3>
+<p>Your carrier does not include Visual Voicemail on your plan, so the Phone app falls back to calling your carrier&#x27;s voicemail line. Tap the button and follow the recording to set a PIN and greeting. If you want the message list on screen, ask your carrier to add Visual Voicemail to your plan.</p>
+<h3>Can I change my greeting later?</h3>
+<p>Yes. Go to the Phone app, open Voicemail, tap Greeting and choose Custom to record a fresh one. Tap Save when you are happy with it. You can also switch back to the Default greeting on the same screen.</p>
+<h3>What is Live Voicemail?</h3>
+<p>It is an iPhone feature that shows a live transcript on your screen while a caller leaves a message. You can read the words as they speak and pick up mid-message if it matters. Switch it on under Settings, then Apps, then Phone, then Live Voicemail. Apple lists it for English in the United States and Canada.</p>
+<h3>I forgot my voicemail password. What do I do?</h3>
+<p>Try changing it in Settings, then Apps, then Phone, then Change Voicemail Password. That only works if you know the current password. If you forgot it, contact your carrier. They can reset it after they check your identity.</p>
