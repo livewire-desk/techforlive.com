@@ -3,7 +3,7 @@ title: How to Create a Strong Password You Can Actually Remember
 seo_title: How to create a strong password that you remember
 description: A strong password is long, random and unique. Learn the passphrase method, what to avoid, and how a password manager handles the rest.
 date: 2026-12-04T14:19:00
-updated: 2026-12-04T14:19:00
+updated: 2026-12-05T11:00:00
 category: privacy-security
 desk: security
 image: /media/hand-typing-on-a-laptop-keyboard-6d447749ef-800.webp
@@ -26,6 +26,7 @@ cf_id: 19765
 <table><caption>Three ways to build a password, compared</caption><thead><tr><th>Method</th><th>Length</th><th>Easy to remember</th><th>Hard to guess</th></tr></thead><tbody><tr><td>Four random words</td><td>Varies with the words</td><td>Yes, picture the scene</td><td>Yes, if the words are random</td></tr><tr><td>Eight characters with symbols</td><td>8 characters</td><td>No, hard to recall</td><td>No, too short</td></tr><tr><td>Pet name plus a year</td><td>Often under 12 characters</td><td>Yes, too easy</td><td>No, tried first</td></tr></tbody></table>
 <div class="note"><b>Tip:</b> Aim for 15 characters at least. A passphrase of four short words can fall short, so count the characters before you save it.</div>
 <h2>Patterns attackers try first</h2>
+<figure class="fig"><img src="https://tse1.mm.bing.net/th?q=hand+crossing+out+a+password+written+on+a+notepad&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="hand crossing out a password written on a notepad" loading="lazy" decoding="async"></figure>
 <p>Attackers do not start by guessing at random. They start with what works. Breach lists hold billions of real passwords, collected from sites that were hacked over the years. When a site is breached, its passwords land in those lists, and other attackers reuse them everywhere. Once a password has appeared in a breach, it is worthless, however clever it looked when you made it. That is the first reason <strong>never to reuse a password</strong>.</p>
 <p>Personal details come next. Names of children and pets, birthdays, addresses and sports teams are easy to find on social media. They sit near the top of every guessing list. Famous quotes and song lyrics are there too, and millions of people know the same ones. Words tied to the site itself are just as weak: a password holding the name of the service is one of the <strong>first things tried</strong>.</p>
 <p>Predictable twists come last, and they fool nobody. Swapping a letter for a lookalike number or symbol feels like a clever trick, but it is the oldest trick there is. <strong>Password1!</strong> and Summer2024! satisfy the old rules, yet they follow the same pattern everyone else uses. Guessing software tries these twists first, because so many people use them. If your password would pass a site&#x27;s complexity rules on the first try, an attacker has probably seen it before.</p>

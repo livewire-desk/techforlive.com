@@ -3,7 +3,7 @@ title: How to Stop Pop-Up Ads on Android Phones for Good
 seo_title: Stop pop-up ads on Android in a few quick steps
 description: Pop-up ads on Android usually come from one browser setting, a site notification, or a bad app. Here is how to find which one and shut it off.
 date: 2026-12-04T15:09:00
-updated: 2026-12-04T15:09:00
+updated: 2026-12-05T11:00:00
 category: privacy-security
 desk: security
 image: https://tse4.mm.bing.net/th?q=how+to+stop+pop+up+ads+on+android&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -33,6 +33,7 @@ cf_id: 19767
 <p>Turn on Play Protect as well. In the Play Store, tap your profile picture at the top right, then Play Protect, then Settings. Turn on Scan apps with Play Protect. Google&#x27;s scanner checks apps for harmful behaviour and warns you about the worst offenders. It will not catch every ad-heavy app, but it catches the ones that act like malware.</p>
 <ol class="steps"><li>Press and hold the power button, then touch and hold Power off.</li><li>Tap OK to restart in Safe mode and watch for the ads.</li><li>If the ads stop, an app is the cause. Uninstall the newest apps one at a time.</li><li>Restart normally after each removal and check whether the ads are gone.</li></ol>
 <h2>Stop pop-up ads in Samsung Internet and Firefox</h2>
+<figure class="fig"><img src="https://tse1.mm.bing.net/th?q=Samsung+Galaxy+phone+showing+Samsung+Internet+browser&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="Samsung Galaxy phone showing Samsung Internet browser" loading="lazy" decoding="async"></figure>
 <p>Each browser keeps its own pop-up setting, so changing Chrome&#x27;s setting does nothing for Samsung Internet, and the same holds in reverse. If you use the browser that came with a Galaxy phone, Samsung Internet has its own pop-up switch. Find Block pop-ups in the browser&#x27;s Settings, under its Privacy dashboard, and turn it on. Samsung also offers content blockers under Ad blockers in the same menu.</p>
 <p>Firefox for Android blocks pop-up windows by default, so there is no switch to hunt for. Tracking protection is the setting that matters there. Open Firefox, tap the three dots, then Settings, then Enhanced Tracking Protection, and set it to Strict. Strict blocks more trackers and ad scripts, which cuts down many of the triggers behind pop-ups. Drop a site that stops working back to Standard for that visit.</p>
 <p>Extensions give Firefox one more layer. Open the menu, tap Add-ons, and install uBlock Origin from the list. It blocks display ads and overlay pop-ups together, and it stays on across every site you visit. One extension is enough. Two blockers on the same browser can fight each other and slow pages down.</p>
