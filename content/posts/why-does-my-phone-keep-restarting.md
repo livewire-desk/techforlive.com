@@ -3,7 +3,7 @@ title: Why Does My Phone Keep Restarting? Fix It in Six Steps
 seo_title: Why Your Phone Keeps Restarting and How to Stop It
 description: Your phone keeps restarting on its own. Learn the common causes, from a bad app to a worn battery, and work through the free fixes in order.
 date: 2026-12-05T14:47:00
-updated: 2026-12-05T14:47:00
+updated: 2026-12-06T10:59:00
 category: phones-batteries
 desk: phones
 image: https://tse3.mm.bing.net/th?q=why+does+my+phone+keep+restarting&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -21,6 +21,7 @@ cf_id: 20113
 <table><thead><tr><th>At a glance</th><th>Answer</th></tr></thead><tbody><tr><td>First fix</td><td>Force restart, costs nothing</td></tr><tr><td>Storage floor</td><td>Keep several gigabytes free</td></tr><tr><td>Likely cause</td><td>One bad app</td></tr><tr><td>Last resort</td><td>Factory reset after a backup</td></tr><tr><td>Hardware sign</td><td>Restarts after a reset</td></tr></tbody></table>
 [[tool:battery-life-calculator]]
 <h2>Start with the free fixes that take five minutes</h2>
+<figure class="fig"><img src="https://tse4.mm.bing.net/th?q=hand+holding+phone+with+charging+cable&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="hand holding phone with charging cable" loading="lazy" decoding="async"></figure>
 <p>Try a force restart first. It clears temporary glitches without touching your data. Press the buttons in this order on an iPhone 8 or newer. Press and quickly release the volume up button. Next, press and quickly release the volume down button. Hold the side button until the Apple logo appears. Samsung Galaxy phones use a different pair of buttons. Press and hold the side button and the volume down button together for more than seven seconds. On other Android phones, hold the power and volume down buttons together until the phone restarts. The exact pair differs by maker, so check your maker&#x27;s help page if that pair does nothing. Another restart straight away means you move to the next step.</p>
 <p>Charge the phone with the charger and cable it came with, or a known good one. Nearly empty batteries can shut the phone down, and a worn one can do the same at a higher charge level. Leave it plugged in for at least half an hour before you judge the result. Take the case off while it charges. Cases trap heat, and heat is one of the triggers for a restart. When the phone feels hot to the touch, set it down in a cool spot and leave it alone until it cools.</p>
 <p>Samsung owners should check one setting before going further. Galaxy phones can restart on purpose at night, through a feature called Auto restart. Open Settings, then Device care, then Auto optimization, then Auto restart, and switch off Restart when needed. Night-only restarts point straight at this setting.</p>

@@ -3,7 +3,7 @@ title: YouTube on Android Auto: How to Watch Videos in Your Car
 seo_title: YouTube on Android Auto: Watch Videos While Parked
 description: YouTube is finally coming to Android Auto, but only while your car is parked. Here is how to check if you have it and what to do while you wait.
 date: 2026-12-05T14:48:00
-updated: 2026-12-05T14:48:00
+updated: 2026-12-06T10:59:00
 category: internet-apps
 desk: apps
 image: https://tse4.mm.bing.net/th?q=youtube+on+android+auto+how+to+watch&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -33,6 +33,7 @@ cf_id: 20112
 <p>Mind the battery and the clock. Watching video with the engine off draws power from the car&#x27;s battery, and a long session could leave it low. Keep sessions short if the engine is off, or leave the engine running while you watch. Set a rough time limit for yourself before you start. Charging stops make a natural end point, and so does a school pickup.</p>
 <p>Sound needs a little thought too. Audio comes through the car&#x27;s speakers, so keep the volume low in a quiet parking lot or near sleeping children. Headphones are a poor choice in a car. They block sounds you may need to hear, such as a horn or a knock on the window. Stay aware of your surroundings, even parked. Lock the doors if you feel unsure about the spot.</p>
 <h2>What YouTube on Android Auto cannot do yet</h2>
+<figure class="fig"><img src="https://tse4.mm.bing.net/th?q=car+dashboard+screen+with+app+icons&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="car dashboard screen with app icons" loading="lazy" decoding="async"></figure>
 <p>Driving is the big limit. Video on the move is not possible, and Google gives no way around it. Pull away from the curb and playback stops. Your screen then shows &#x27;Not available while driving&#x27;, and the YouTube icon in the dock greys out until you park again. That is the design, not a bug. Treat any site that promises a trick to beat it with suspicion.</p>
 <p>Background audio is the other gap. Google had said YouTube Premium subscribers would get background audio while driving, so the sound could keep playing with the screen off. Early testing found that part was not working yet. Some later rollout may switch it on, but no date has been given. For now, Premium changes nothing about driving playback. Sound stops with the video.</p>
 <p>Quality has a ceiling too. Playback tops out in high definition where available, so no sharper 4K video reaches the car screen. That level suits a dashboard display, since it is smaller than a living-room television and sits further from your eyes. Cinema quality is not the point here. Its point is a wait made shorter, not a home theater in the car.</p>
