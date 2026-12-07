@@ -3,7 +3,7 @@ title: How to Find Downloaded Files on Android Quickly
 seo_title: Find Downloaded Files on Android: Files App & Chrome
 description: Lost a file on your Android phone? Open the Files app, tap Downloads, or check Chrome's download list. Exact steps for Pixel, Samsung and other phones.
 date: 2026-12-06T14:46:00
-updated: 2026-12-07T11:02:00
+updated: 2026-12-07T11:04:00
 category: phones-batteries
 desk: phones
 image: https://tse1.mm.bing.net/th?q=how+to+find+downloaded+files+on+android&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -20,6 +20,7 @@ cf_id: 20497
 <table><thead><tr><th>At a glance</th><th>Answer</th></tr></thead><tbody><tr><td>First place to look</td><td>Files app, then Downloads</td></tr><tr><td>Chrome download list</td><td>More, then Downloads</td></tr><tr><td>Find by name</td><td>Search bar at the top</td></tr><tr><td>Samsung phones</td><td>My Files, then Downloads</td></tr><tr><td>App downloads</td><td>Inside the app itself</td></tr><tr><td>Move to computer</td><td>USB cable, browse the phone</td></tr></tbody></table>
 [[tool:download-time-calculator]]
 <h2>Check Chrome&#x27;s download list when the file came from the web</h2>
+<figure class="fig"><img src="https://tse1.mm.bing.net/th?q=Chrome+browser+Downloads+screen+on+an+Android+phone+showing+a+list+of+downloaded+files&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="Chrome browser Downloads screen on an Android phone showing a list of downloaded files" loading="lazy" decoding="async"></figure>
 <p>Chrome keeps its own list of downloads, apart from the Files app. That list is handy when you remember the website but not the file name. It shows each download, whether it finished, and what you can do with it. To open that list, tap the three-dot menu in Chrome and choose Downloads. The list opens with your latest download at the top.</p>
 <p>Files still coming down show a <strong>Pause</strong> button beside them. Tap Pause to stop one for now, or Cancel to drop it. A finished file can be shared, renamed or deleted from the same list. More beside the file opens Share, Rename and Delete. To share more than one file, touch and hold the files you want, then tap Share.</p>
 <p>Every file Chrome saves lands in your default download location. Its help page points you to the Files app to see all your downloads. So the Chrome list is a shortcut, not a second copy. The file itself lives in the <strong>Downloads</strong> folder. Wherever your address bar sits, the three-dot More button sits beside it. Tap it, then tap Downloads.</p>
