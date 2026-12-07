@@ -3,7 +3,7 @@ title: How to Silence Unknown Callers on iPhone in Seconds
 seo_title: Silence Unknown Callers on iPhone: The Quick Setting
 description: Silence unknown callers on iPhone in under a minute: the exact setting, what still rings, and how to keep the calls you actually want.
 date: 2026-12-06T13:28:00
-updated: 2026-12-06T13:28:00
+updated: 2026-12-07T11:01:00
 category: phones-batteries
 desk: phones
 image: https://tse3.mm.bing.net/th?q=how+to+silence+unknown+callers+on+iphone&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -15,7 +15,7 @@ cf_id: 20496
 <h2>How to silence unknown callers on iPhone</h2>
 <p>You will find the switch in the Phone settings, and it takes less than a minute to reach. Open the Settings app, tap Apps, then tap Phone. Scroll down until you see Screen Unknown Callers, then tap it. Three choices appear: Never, Ask Reason for Calling, and Silence. Tap Silence, and a tick marks your choice right away. Nothing else on your phone changes at all.</p>
 <p>Once it is on, it stays on until you change it, so you do not need to repeat it. Saved contacts ring, and so do numbers you called recently. Only callers your phone does not recognise are sent to voicemail. Think of it as a doorman who only opens the door for names on the list.</p>
-<p>Should the screen look different, your iPhone is running older software. Older iPhones show one switch instead of three choices: Settings, then Phone, then turn on Silence Unknown Callers. Both layouts do the same job. Calls from unsaved numbers go to voicemail, and the rest ring as usual. Follow the layout on your own screen, and pick Silence either way.</p>
+<p>If your screen looks different, your iPhone may be running an older version of iOS. Older versions show one switch instead of three choices: Settings, then Phone, then turn on Silence Unknown Callers. Both layouts do the same job. Calls from numbers your phone does not recognise go to voicemail, while saved contacts, numbers you called recently, and numbers your phone recognises from your mail and messages ring as usual. Follow the layout on your own screen, and pick Silence either way.</p>
 <ol class="steps"><li>Open Settings, then tap Apps near the bottom of the list.</li><li>Tap Phone, then scroll down to Screen Unknown Callers.</li><li>Tap Silence. A tick appears next to it, and the change takes effect at once.</li></ol>
 <table><thead><tr><th>At a glance</th><th>Answer</th></tr></thead><tbody><tr><td>Setting path</td><td>Settings &gt; Apps &gt; Phone</td></tr><tr><td>Choice to pick</td><td>Silence</td></tr><tr><td>What still rings</td><td>Contacts and recent calls</td></tr><tr><td>Silenced calls go to</td><td>Voicemail and Recents</td></tr><tr><td>FaceTime switch</td><td>Settings &gt; Apps &gt; FaceTime</td></tr><tr><td>To turn it off</td><td>Choose Never</td></tr></tbody></table>
 <h2>What happens when you turn it on</h2>
