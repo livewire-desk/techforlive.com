@@ -3,7 +3,7 @@ title: How to Turn On Do Not Disturb on iPhone in Seconds
 seo_title: Turn On Do Not Disturb on iPhone: Quick Steps
 description: Learn how to turn on Do Not Disturb on iPhone from Control Center or Settings, set a schedule, and let the right people through.
 date: 2026-12-06T15:42:00
-updated: 2026-12-07T11:01:00
+updated: 2026-12-07T11:04:00
 category: phones-batteries
 desk: phones
 image: https://tse4.mm.bing.net/th?q=how+to+turn+on+do+not+disturb+on+iphone&w=820&h=462&c=7&rs=1&p=0&o=5&pid=1.7
@@ -38,6 +38,7 @@ cf_id: 20498
 <p>Your Lock Screen can switch the mode on for you. In iOS 16 and later you can link a Lock Screen wallpaper to Do Not Disturb, so choosing that wallpaper turns the mode on. Press and hold the Lock Screen, swipe to the wallpaper you linked, and tap it. The moon icon appears and quiet mode starts. Swap to a different wallpaper and the mode switches off again.</p>
 <p>Siri gives you a hands-free switch. Say Turn on Do Not Disturb and the mode starts without you touching the screen. Say Turn off Do Not Disturb and sound comes back. That is the quickest way to silence the phone while you drive or cook.</p>
 <h2>Common mistakes that leave your phone noisy</h2>
+<figure class="fig"><img src="https://tse4.mm.bing.net/th?q=person+checking+iPhone+Focus+settings&amp;w=560&amp;h=380&amp;c=7&amp;rs=1&amp;p=0&amp;o=5&amp;pid=1.7" alt="person checking iPhone Focus settings" loading="lazy" decoding="async"></figure>
 <p>One common mistake is turning on the wrong Focus. The Control Center button shows the name of the Focus that is on, so look at it before you tap. If the button reads Personal, Work or Sleep, that Focus is the one running, and it has its own list of allowed people. Press and hold the button to see which Focus is on, then tap Do Not Disturb to switch to it.</p>
 <p>A forgotten schedule is the next trap. A bedtime schedule you set months ago still runs every night, and a work schedule still starts on weekdays. When calls stop ringing for no clear reason, check Settings &gt; Focus &gt; Do Not Disturb. Look under Set a Schedule before you blame the phone.</p>
 <p>Silence on one device does not mean silence everywhere. Share Across Devices only works when every device uses the same Apple Account and the setting is on. A second phone, a work iPad or a family member&#x27;s handset will keep ringing unless you silence it too. If only one device keeps ringing, its own Focus settings are the place to look.</p>
