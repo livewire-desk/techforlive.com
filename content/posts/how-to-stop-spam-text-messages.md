@@ -3,7 +3,7 @@ title: How to stop spam text messages on iPhone and Android
 seo_title: How to stop spam text messages on your mobile phone
 description: How to stop spam text messages: block senders, filter unknown numbers, report junk in your app and forward spam to 7726 on iPhone and Android.
 date: 2026-12-17T16:51:00
-updated: 2026-12-17T16:51:00
+updated: 2026-12-18T10:59:00
 category: privacy-security
 desk: security
 image: /media/hands-typing-on-a-smartphone-7e04b447d4-800.webp
@@ -20,6 +20,7 @@ cf_id: 23807
 <table><caption>What each anti-spam move does</caption><thead><tr><th>Move</th><th>What it does</th><th>What it does not do</th></tr></thead><tbody><tr><td>Block</td><td>Stops that number texting you</td><td>Stop new numbers trying</td></tr><tr><td>Filter unknown senders</td><td>Keeps unknown texts out of your main list</td><td>Delete junk for good</td></tr><tr><td>Report in the app</td><td>Tells the app maker about junk</td><td>Stop the sender by itself</td></tr><tr><td>Forward to 7726</td><td>Helps your carrier spot similar spam</td><td>Guarantee no more spam</td></tr></tbody></table>
 <table><thead><tr><th>At a glance</th><th>Answer</th></tr></thead><tbody><tr><td>Forward spam to</td><td>7726 (SPAM)</td></tr><tr><td>Tap links</td><td>Never in unexpected texts</td></tr><tr><td>Report then</td><td>Block the sender too</td></tr><tr><td>Reply STOP</td><td>Only real sign-ups</td></tr><tr><td>Filtering</td><td>Unknown senders, separate list</td></tr><tr><td>Menu names</td><td>Vary by phone version</td></tr></tbody></table>
 <h2>Block the sender on iPhone and Android</h2>
+<figure class="fig"><img src="/media/hands-holding-a-phone-showing-a-text-message-threa-809d1e937a-800.webp" alt="Hands holding a phone showing a text message thread" loading="lazy" decoding="async"><figcaption>Photo: RDNE Stock project via Pexels, Pexels License (free to use)</figcaption></figure>
 <p>Blocking is the fastest win. It takes under a minute. Once blocked, that number&#x27;s texts no longer arrive normally. An organisation using several numbers or sender names can still reach you, though. That is why filtering and reporting still matter.</p>
 <p>On an iPhone, open the conversation in Messages and tap the name or number at the top. Tap Info, then scroll down and choose <strong>Block this Caller</strong> or <strong>Block Contact</strong>. The exact wording depends on your iOS version and whether the sender is saved in your contacts.</p>
 <p>Android phones using Google Messages work a little differently. Touch and hold the conversation, tap Block, tick <strong>Report spam</strong> if shown, then tap OK. You can also open the conversation, tap More options, then Details, then Block and report spam.</p>
