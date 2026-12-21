@@ -3,7 +3,7 @@ title: How to Update an Android Phone Without the Guesswork
 seo_title: How to Update an Android Phone: Pixel and Samsung Steps
 description: Learn how to update an Android phone on Pixel and Samsung models, check your version, and fix a missing or stuck software update.
 date: 2026-12-20T15:15:00
-updated: 2026-12-20T15:15:00
+updated: 2026-12-21T10:59:00
 category: phones-batteries
 desk: phones
 image: /media/person-holding-a-smartphone-indoors-at-home-e9bcb3d0be-1200.webp
@@ -27,6 +27,7 @@ cf_id: 24689
 <p>Checking your current version takes seconds. Head to <strong>Settings</strong>, tap <strong>About phone</strong>, then <strong>Android version</strong>. Listed there are the Android version and security update date. Build details and Google Play system update appear too.</p>
 <ol class="steps"><li>Start in Settings, then tap System.</li><li>Choose Software updates, or Software update if shown.</li><li>Use the download or install option on that screen.</li><li>Answer the prompts, then restart when asked.</li></ol>
 <h2>Samsung phones use a slightly different path</h2>
+<figure class="fig"><img src="/media/hands-holding-a-smartphone-and-tapping-its-screen--5ac5e2be44-800.webp" alt="Hands holding a smartphone and tapping its screen indoors" loading="lazy" decoding="async"><figcaption>Photo: Pixabay via Pexels, Pexels License</figcaption></figure>
 <p>Samsung puts the door in another place. Start in <strong>Settings</strong>, then look for <strong>Software update</strong> near the bottom. Some models or carriers call it <strong>System updates</strong> instead, so choose <strong>Download and install</strong> when that wording appears. Other screens say Check for system updates, or Check for software updates.</p>
 <p>Download prompts may show a <strong>Download now</strong> button next. Press it, then follow the install prompts on screen. Slightly different words do not mean you took a wrong turn. Look for download, install or check wording each time you visit that screen.</p>
 <p>Software details live elsewhere on Samsung phones. Go to <strong>Settings</strong>, tap <strong>About phone</strong>, then <strong>Software information</strong>. Shown there are the software details for your model.</p>
