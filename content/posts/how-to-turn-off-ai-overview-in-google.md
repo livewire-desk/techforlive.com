@@ -3,7 +3,7 @@ title: How to Turn Off AI Overview in Google Search Results
 seo_title: Turn Off Google AI Overview: What Actually Works
 description: Google has no off switch for AI Overview. Use the Web filter for plain links, or make that view your Chrome or Edge address-bar default.
 date: 2026-12-25T15:03:00
-updated: 2026-12-25T15:03:00
+updated: 2026-12-26T10:58:00
 category: future-tech
 desk: ai
 image: /media/hands-using-a-laptop-beside-a-smartphone-and-noteb-f4a86b70b6-800.webp
@@ -37,6 +37,7 @@ cf_id: 26039
 <ol class="steps"><li>Open Chrome Settings, then choose Search engine.</li><li>Choose Manage search engines and site search.</li><li>Next to Site search, choose Add.</li><li>Enter a name, a shortcut, and the address below.</li><li>Choose Add, then open the More menu beside it.</li><li>Choose Make default, then test an address-bar search.</li></ol>
 <p><b>Custom search address for Google Web view</b></p><pre><code>https://www.google.com/search?q=%s&amp;udm=14</code></pre>
 <h2>Edge, phones and the Google app behave differently</h2>
+<figure class="fig"><img src="/media/person-holding-a-smartphone-indoors-at-home-e9bcb3d0be-800.webp" alt="Person holding a smartphone indoors at home" loading="lazy" decoding="async"><figcaption>Photo: cottonbro studio, Pexels License</figcaption></figure>
 <p>Microsoft Edge offers a similar route on a computer. Open Settings, then Privacy, search, and services. Next, open Address bar and search, then Manage search engines. Add the same Web-view address there, and set it as the search used in the address bar.</p>
 <p>Phones are less flexible. Chrome on a phone, Safari, and the Google app do not offer the same custom-address default. That leaves a per-search choice on mobile, made after each query runs.</p>
 <p>Bookmarking can soften that extra tap. Some people keep a shortcut to Google on the home screen for quick access. Others simply stay in the normal view for quick lookups. Neither approach removes the feature itself, so set expectations accordingly.</p>
