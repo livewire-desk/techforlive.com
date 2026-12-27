@@ -3,7 +3,7 @@ title: Why Is My Phone Storage Full? What to Delete First
 seo_title: Phone Storage Full? Find What Is Taking Space
 description: Phone storage fills with photos, videos, chat media, downloads and app data. See the breakdown first, then free space safely step by step.
 date: 2026-12-26T16:48:00
-updated: 2026-12-26T16:48:00
+updated: 2026-12-27T10:58:00
 category: phones-batteries
 desk: phones
 image: /media/woman-sitting-on-a-sofa-at-home-looking-at-her-sma-451ec3fda9-800.webp
@@ -45,6 +45,7 @@ cf_id: 26093
 <p>Unused apps are easy candidates when data matters little. Travel, event and shopping apps often stay long after their purpose ends. Games may hold downloaded packs even when rarely opened.</p>
 <div class="note warn"><b>Warning:</b> Read every delete prompt carefully. Similar-looking buttons can remove very different amounts of data.</div>
 <h2>Free up space on iPhone and Android</h2>
+<figure class="fig"><img src="/media/hands-using-a-laptop-beside-a-smartphone-and-noteb-f4a86b70b6-800.webp" alt="Hands using a laptop beside a smartphone and notebooks on a wooden desk, seen from above" loading="lazy" decoding="async"><figcaption>Photo: Vlada Karpovich on Pexels, Pexels License</figcaption></figure>
 <p>Use the category you found to choose a route. Photo-heavy phones need media review, while app-heavy phones need app-by-app decisions. Download-heavy phones need streaming and chat apps opened one at a time. This decision tree avoids random deleting. Work through one category, finish it, then move on.</p>
 <p>Apple offers offloading as a gentler app option. Offload App frees storage used by the app while keeping its documents and data. Delete App removes the app and related data from the phone. Recommendations under iPhone Storage can be enabled or reviewed item by item.</p>
 <p>Pixel owners can open Settings, then Storage, then Free up space. From there, files can be selected or browsed before moving them to trash. For one app, Google gives Settings, Apps, See All Apps, then Storage and cache. Clear cache sits on that screen. If Free up space is missing on your model, use the storage categories and app screens instead, because Android makers arrange these tools differently.</p>
