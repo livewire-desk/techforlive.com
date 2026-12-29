@@ -3,7 +3,7 @@ title: How to Use HC-SR04 Ultrasonic Sensor With Arduino
 seo_title: HC-SR04 Ultrasonic Sensor With Arduino: Wiring Guide
 description: Wire an HC-SR04 ultrasonic sensor to an Arduino Uno, upload a short sketch, and turn echo timing into a distance reading in centimetres.
 date: 2026-12-28T15:14:00
-updated: 2026-12-28T15:14:00
+updated: 2026-12-29T10:59:00
 category: robotics-diy
 desk: science
 image: /media/blue-hc-sr04-ultrasonic-sensor-module-with-two-rou-0c6f40cb10-1200.webp
@@ -72,6 +72,7 @@ void loop() {
 <p>For a steadier number, take several readings and use the middle value. That approach, called a median, ignores the odd wild spike better than a plain average. Leave a short pause between measurements too, so late echoes from one ping do not confuse the next. The 200-millisecond delay in the sketch is plenty for a first project. Faster loops are possible later. Calm data beats fast data when a robot is deciding whether to turn.</p>
 <ul><li>Note the reading at a few measured distances before trusting it on a robot.</li><li>Use the middle of several readings when one value jumps oddly.</li><li>Leave a pause between pings so old echoes can die away.</li><li>Slow down or stop sooner when readings start disagreeing with each other.</li></ul>
 <h2>Common mistakes when readings look wrong</h2>
+<figure class="fig"><img src="/media/hc-sr04-ultrasonic-sensor-wired-with-jumper-cables-d348f673ce-800.webp" alt="HC-SR04 ultrasonic sensor wired with jumper cables to an Arduino Uno and breadboard" loading="lazy" decoding="async"><figcaption>Photo: Pradana Aumars via Wikimedia Commons, CC BY-SA 4.0</figcaption></figure>
 <p>No readings at all? Start with the jumpers themselves. Push each one fully home, and swap any wire that feels loose in its socket. Loose Dupont wires, the common push-on jumper type, cause more grief than faulty sensors do. Then check Trig and Echo against the sketch. If the wires use pins 9 and 10 but the code says something else, the Arduino is shouting into one room and listening in another. Match them and retest.</p>
 <p>Readings stuck at zero usually mean no echo returned in time. The target may be too far, too soft, too angled, or simply not in front of the sensor. Move to a solid target at a modest distance and try again. Wild jumps point elsewhere: a wobbling sensor, or measurements fired too quickly. Fix the module in place and slow the loop down. Change one thing at a time so you learn which fix actually worked.</p>
 <p>One myth deserves retiring: this sensor does not measure like a ruler in every material. It times sound in air, and air temperature shifts the speed of sound slightly. For obstacle avoidance, parking beeps and rough level checks, that hardly matters. For precise measurement, it does. Use the HC-SR04 for what it is good at. It tells a small robot that something is near, cheaply and simply, and that is exactly why beginners keep reaching for it.</p>
